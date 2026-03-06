@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Meu portfólio</title>
+</head>
+
+<body>
+    <header class="container text-center">
+        <img src="img/avatarperfil.png.jpg" alt="avatar da Marina" class="rounded-circle" width="150" height="150" srcset="">
+        <p class="lead"> Marina_</p>
+        <h1>Estudante de Engenharia Aeronáutica | Unesp/FESJ</h1>
+        <p>Sou uma estudante apaixonada por ciência, tecnologia e tudo que envolve o céu. Durante minha trajetória escolar, mergulhei em projetos que combinam criatividade, física e matemática para explorar o universo e entender os princípios que mantêm uma aeronave no ar. Meu objetivo é transformar curiosidade em inovação, sempre buscando aprender mais sobre o funcionamento do mundo — e além dele.</p>
+        <p>Minhas habilidades</p>
+        <div>
+            <p class="badge bg-secondary">Matemática(EM)</p>
+            <p class="badge bg-secondary">Física(EM)</p>
+            <p class="badge bg-secondary">Química(EM)</p>
+            <p class="badge bg-secondary">Desenho técnico(Básico)</p>
+        </div>
+    </header>
+    <main class="container mt-5" >
+        <h2>Meus projetos</h2>
+        <div class="row">
+            <!-- projeto 1 -->
+            <div class="col-md-4">
+                 <div class="card" style="width: 18rem;">
+                    <img src="img/obafog.png.jpeg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">ObaFog</h5>
+                      <p class="card-text">Participei, junto com meu grupo, da Obafog, uma competição prática de lançamento de foguetes. Desenvolvemos e construímos foguetes de garrafa PET, aplicando conceitos de física, aerodinâmica e engenharia para alcançar a maior distância possível. Foi uma experiência que uniu teoria, prática e trabalho em equipe, além de fortalecer minha paixão pela área aeroespacial.
+
+.</p>
+                      <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal1">Veja o Projeto</button>
+                    </div>
+                  </div>
+            </div>
+
+
+                <div class="col-md-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="img/feira_3.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">A Física do Voo: Além de Bernoulli</h5>
+                      <p class="card-text">Este projeto que foi desenvolvido em grupo, questiona a explicação tradicional da sustentação, baseada apenas no Princípio de Bernoulli. Por meio de um modelo de asa de isopor e experimentos práticos, demonstramos que essa abordagem é simplificada e não suficiente. Destacamos o papel fundamental do Efeito Coandă, que explica como o ar tende a se aderir à superfície curva da asa, sendo essencial para a geração da força de sustentação. Este trabalho foi apresentado na 24ª Mostra Científica e Tecnológica de Bauru, propondo uma reflexão sobre como esse tema é abordado nas aulas de física.
+
+.</p>
+                      <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal2">Veja o Projeto</button>
+                    </div>
+                  </div>
+            </div>
+
+             <!-- projeto 3 -->
+          <div class="col-md-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="img/astrometrics_1.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">AstroMetrics</h5>
+                      <p class="card-text">Participei da eletiva Astrometrics, que une matemática, física e astronomia para entender os fenômenos do universo. Durante o curso, aprendemos conceitos como velocidade de escape e seu cálculo, exploramos temas como matéria escura, além de outros conteúdos fundamentais que são base para competições como a Olimpíada Brasileira de Astronomia e Astronáutica (OBA). Uma experiência que combinou raciocínio lógico, cálculos e curiosidade científica para decifrar os segredos do cosmos.</p>
+                      <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal3">Veja o Projeto</button>
+                    </div>
+                  </div>
+            </div>
+
+<!-- projeto 4 -->
+         <div class="col-md-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="img/qtc.4.jpeg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                      <h5 class="card-title">Ano Internacional da Ciência e da Mecânica Quântica</h5>
+                      <p class="card-text">Este projeto foi desenvolvido para a feira de ciências com o objetivo de tornar conceitos fundamentais da mecânica quântica mais acessíveis e compreensíveis para estudantes e para o público em geral. A proposta foi apresentar ideias que normalmente são vistas como muito abstratas de forma simples, visual e interativa.</p>
+                      <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal4">Veja o Projeto</button>
+                    </div>
+                  </div>
+            </div>
+
+        </div>
+
+
+        <!--  modal 1-->
+<div class="modal" id="modal1" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Olímpiada Brasileira de Foguetes</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>Desenvolvemos um foguete de garrafa PET com dois estágios.</p> 
+                    <p>Durante os primeiros testes, o sistema de desacoplamento entre os estágios não funcionou corretamente, impedindo a separação. Após ajustes, na terceira tentativa, o desacoplamento ocorreu como planejado, permitindo que o segundo estágio entrasse em ação e impulsionasse ainda mais o foguete. Alcançamos uma marca de 121 metros de distância, aplicando na prática conceitos de física, aerodinâmica e engenharia de foguetes.</p>
+                
+            </div>
+            <img src="img/foguete_1.jpg" alt="">
+            <img src="img/foguete_2.jpg" alt="">
+            <img src="img/foguete_3.jpg" alt="">
+            <img src="img/foguete_6.jpg" alt="">
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--  modal 2-->
+<div class="modal" id="modal2" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Feira de Ciências 2024</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>Durante os testes, posicionamos a asa em diferentes ângulos e intensidades de fluxo de ar para observar como o comportamento do escoamento variava. Percebemos que pequenas mudanças na inclinação da asa já eram suficientes para alterar a direção do fluxo e, consequentemente, o comportamento da força gerada. Ao longo dos experimentos, registramos como o ar se desviava sobre e sob a asa, tornando visível o fenômeno que estudávamos e reforçando a importância da interação do fluxo com a superfície da asa.</p> 
+                    <p>Ao observar o funcionamento da asa, ficou evidente a influência do Efeito Coandă. O fluxo de ar, ao passar pela superfície curva da asa, tendia a se manter aderido a ela, sendo desviado para baixo. Esse desvio do fluxo é fundamental, pois, segundo a terceira lei de Newton, gera uma reação oposta que resulta na força que empurra a asa para cima. Sem esse efeito, o ar simplesmente se separaria da asa, e a geração de sustentação seria drasticamente comprometida. Isso evidenciou, na prática, como o Efeito Coandă tem um papel direto e indispensável no comportamento do fluxo ao redor da asa e na produção da força que permite o voo.
+
+</p>
+                
+            </div>
+            <img src="img/feira_8.jpg" alt="">
+            <img src="img/feira_4.jpg" alt="">
+            <img src="img/feira_5.jpg" alt="">
+            <img src="img/feira_6.jpg" alt="">
+             <img src="img/feira_1.jpg" alt="">
+              <img src="img/feira_2.jpg" alt="">
+               <img src="img/feira_3.jpg" alt="">
+                <img src="img/feira_7.jpg" alt="">
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- modal 3--> 
+ <div class="modal" id="modal3" tabindex="-1"> 
+    <div class="modal-dialog"> <div class="modal-content">
+         <div class="modal-header">
+             <h5 class="modal-title">Eletiva Astrometrics 2023</h5>
+              <button type="button"
+               class="btn-close" 
+               data-bs-dismiss="modal" 
+               aria-label="Close">
+            </button>
+         </div> 
+         <div class="modal-body"> 
+                <p>A eletiva Astrometrics surgiu como uma proposta para conectar conceitos de matemática, física e astronomia de forma aplicada. Ao longo das aulas, exploramos questionamentos sobre como os corpos celestes se movimentam, quais forças atuam no universo e por que certos fenômenos acontecem. Entre cálculos, discussões e simulações, mergulhamos em temas que vão desde a compreensão da gravidade até mistérios como a matéria escura. Uma oportunidade de enxergar o cosmos muito além da teoria, com uma abordagem prática e investigativa.</p> 
+            </div>
+             <img src="img/eletiva_4.jpg" alt=""> 
+             <img src="img/eletiva_1.jpg" alt=""> 
+             <img src="img/eletiva_2.jpg" alt="">
+              <img src="img/eletiva_3.jpg" alt=""> 
+              <img src="img/eletiva_5.jpg" alt=""> 
+              <div class="modal-footer"> 
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                >Close</button>
+             </div>
+             </div> 
+            </div>
+         </div>
+
+         <!--  modal 4-->
+<div class="modal fade" id="modal4" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Experimentos de Mecânica Quântica</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+
+                <p>
+                O ano de 2025 foi declarado pela UNESCO como o Ano Internacional da Ciência e da Mecânica Quântica, criando uma oportunidade especial para aproximar a física moderna da comunidade escolar. A mecânica quântica, muitas vezes vista como difícil, está presente em tecnologias do dia a dia, como lasers, computadores e exames de imagem.  Nesse contexto, o projeto busca responder à questão de como tornar esses conceitos compreensíveis por meio de práticas simples.  O projeto tem como objetivo tornar esses conteúdos acessíveis por meio de experiências simples e interativas, em consonância com a BNCC e o Currículo Paulista, que valorizam a alfabetização científica, o protagonismo dos estudantes e a aprendizagem investigativa.
+                </p>
+                <img src="img/atc.2.jpeg" class="img-fluid mb-3">
+                <img src="img/qtc.3.jpeg" class="img-fluid mb-3">
+                <img src="img/qtc.4.jpeg" class="img-fluid mb-3">
+
+                <hr>
+
+                <h5>Experimento do Gato de Schrödinger</h5>
+                <p>
+                Representação do famoso experimento mental proposto por Erwin Schrödinger, que ilustra o conceito 
+                de superposição quântica.
+                </p>
+
+                <img src="img/qtd.11.jpeg" class="img-fluid mb-3">
+                <img src="img/qtd.12.jpeg" class="img-fluid mb-3">
+                <img src="img/qtd.14.jpeg" class="img-fluid mb-3">
+                <img src="img/qtd.9.jpeg" class="img-fluid mb-3">
+
+                <hr>
+
+                <h5>Experimento da Dupla Fenda</h5>
+                <p>
+                Demonstração inspirada no experimento da dupla fenda, que mostra o comportamento dual da luz e das partículas.
+                </p>
+
+                <img src="img/qtc.7.jpeg" class="img-fluid mb-3">
+                <img src="img/qtc.8.jpeg" class="img-fluid mb-3">
+                <img src="img/qtc.10.jpeg" class="img-fluid mb-3">
+
+                <hr>
+
+                <h5>Princípio da Incerteza de Heisenberg</h5>
+                <p>
+                Explicação didática sobre o princípio da incerteza, mostrando que não é possível medir com precisão absoluta
+                certas grandezas físicas simultaneamente.
+                </p>
+
+                <img src="img/qtc.5.jpeg" class="img-fluid mb-3">
+                <img src="img/qtc.6.jpeg" class="img-fluid mb-3">
+
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+       <footer class="container py-5">
+    <h2>Entre em contato</h2>
+    <div>
+        <i class="bi bi-envelope-at"></i>
+        <a>marinavcm8@gmail.com</a>
+
+
+        <i class="bi bi-file-person-fill"></i>  
+        <a href=" https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K1560217H3&tokenCaptchar=03AFcWeA6hK95201IK2y-QxLe-VJ3SbsBc4KV6cbjQVyfkAtdIm-eipzq1Iav6byUK2CQNabhut_MJGAJrK-bwFTE2axsMZRjSBYxE_Rntw3xpVe_Fb50J_V6z0hx-GMHtLToMdcPcE0a2C7XLLuGTzKWxbHx8NGiDJYhDfyoCISOXZgr9tTgfcbjYmeX8N6MIW4vt444ezoQ0A4riGbgzgPHrFHjVd6pTuW20iJl6XwOKxGqf5nRgYZZwyn5VUwBenUkDmmS1c-AVrUNWktXPoTpcZSUg0HPvna4jG_R5Qbm6afJv7h6dbzXq0K8BBHZ0S8auu3LCCuKhH3fxmcIBrLr3-TX1ZiJFivXD19GEi4JIrkPFCHuiqEgU29Dy5O32IqgpUTG_h17AHEe68wZdvIyq9LJjwZCr1wZxUuS02IjuqKHAuAq3m1GGtVqvUg2ZneKZ-WTkQ58nSf6blpQke5IcvyXvaBvNk4tSKwocNRJuV7iqzv2JBKYR8ud3YhzswOokxdoJb-72RK9PSaPo_bSh4ZYSTbtrmgmIEoGSwQ4um526UjdcxnXpMCWogATJsrJVyMpjj1vDULlrM2Kb1A286wMkuPqEJSsG6OogtgaiMvZ-yO545IWVIGNj5kTI0HG3mqHZ1mKPnx72a3QS2SaUwGF9GVMyN7jzZNJtjvXoqDO9Txe7VXUrTNky_kWJ1jxcupUouJ55PLY7qDPdBVxk7yMDAu8CxoA6CuK2SjWqZ-0HcoJ4blKM_Ww4eyNVgfeNmD01UOYy9NEkix4BmPh4rbIoEU0sVCYT8mIa6zxPzyCJZ6G_jXkDcMenPa-q-0wAQFCRtgC6BeHn4hwC9BUIO_2AMH8d6v3-EBUKD_Ir_lbGUuY1xhE2mgIC7dKYF6AA_UCYCenXN_w_EDbAwRcvlkOSi_bZNq24Byh4H5Tkn-CNdMRUzuA">Lattes</a>
+    </div>
+    <div>
+    <p class="my-5 text-center">© Copyright 2025. Produzido por Marina Leme</p>
+    </div>
+    </footer>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

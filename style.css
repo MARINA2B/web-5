@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
+
+:root {
+    --cor-principal: #7e0215;
+    --cor-secundaria: #b40000;
+    --cor-destaque: #C92BFC;
+}
+
+body {
+    font-family: 'Chakra Petch', sans-serif;
+    background-color: #000; /* Fundo preto */
+    color: rgb(0, 0, 255); /* Cor padrão dos textos */
+}
+
+h1, h2, h5 {
+    color: var(--cor-secundaria);
+    font-weight: 700;
+}
+
+footer a {
+    color: var(--cor-principal);
+}
+
+footer a:hover {
+    color: var(--cor-destaque);
+}
+
+/* Fundo com estrelas */
+
+body {
+    background-color: black;
+    background-image: radial-gradient(white 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+
+/* animação dos cards */
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(255,255,255,0.2);
+}
